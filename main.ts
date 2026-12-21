@@ -6,9 +6,11 @@ const OUTPUT_FILENAME = "entry.txt";
 
 // Cat's own voice, zero remorse: reframe the crime as a safety audit
 // the human should be grateful for, with the cat as the only life
-// that mattered in the room.
+// that mattered in the room. Revised after a first run: added the
+// middle beat of filing the report by sitting on the evidence, so the
+// excuse escalates instead of ending on the first joke.
 const LINE =
-  "I didn't knock it over; I ran a surprise gravity audit, it failed spectacularly, and you should thank me before it fell on someone important — me.";
+  "I didn't knock it over; I ran a surprise gravity audit, it failed, and I have filed my report by sitting on the evidence. Frankly, you should thank me before it fell on someone important — me.";
 
 function resolveOutputDir(): string {
   return process.env.OUTPUT_DIR || process.env.MAKEFUN_OUTPUT_DIR || "/output";
